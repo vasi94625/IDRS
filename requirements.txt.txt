@@ -1,0 +1,5 @@
+### `requirements.txt` content to copy and save
+
+```
+streamlit==1.52.1
+```
